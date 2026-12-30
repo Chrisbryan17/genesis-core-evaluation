@@ -1,0 +1,39 @@
+{
+  "scope": "Historical independent aggregate audit of synthetic scheduling policy research; not part of runnable V0 and no redistributable frozen policy tables. Recomputed all paired means and intervals from archived scores, checking exact equality against archived summaries. No fresh simulator run.",
+  "original_archive_sha256": "644bd75111d943cf78297370ee667a3af0d2ef31d65ff17c17176561426a87ca",
+  "source_score_sha256": "6d89f6b77b189bca8f1cd83b81c63c37e91d4dfda56dadbe8f260e07019fa305",
+  "unique_synthetic_worlds": 3072,
+  "pair_statistics_recomputed": 208,
+  "four_candidate_bank_combinations": {
+    "0/a": {
+      "worst_stress_lower95": 12.431921475032283,
+      "history_noninferiority_lower95": -0.46535949989259007,
+      "original_gate_pass": true
+    },
+    "0/b": {
+      "worst_stress_lower95": 12.4568108282537,
+      "history_noninferiority_lower95": -0.35177646188768374,
+      "original_gate_pass": true
+    },
+    "1/a": {
+      "worst_stress_lower95": 10.915659819812024,
+      "history_noninferiority_lower95": -0.27569489436900785,
+      "original_gate_pass": true
+    },
+    "1/b": {
+      "worst_stress_lower95": 12.0513378199023,
+      "history_noninferiority_lower95": -0.15611975456167093,
+      "original_gate_pass": true
+    }
+  },
+  "archived_independent_audit_counts": {
+    "episodes": 49152,
+    "action_replays": 1291408,
+    "candidate_action_replays": 577536,
+    "mutants_rejected": 12,
+    "rounds": 2359296,
+    "pair_recomputations": 208
+  },
+  "archived_invalid": 0,
+  "limitations": "Named fixed controls, declared regimes only; not general scientific intelligence, real-world safety or unseen family transfer. Archive includes private dependencies and frozen tables, excluded."
+}

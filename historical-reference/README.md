@@ -1,0 +1,3 @@
+# Archived R13/R14 reference source — intentionally incomplete
+
+This directory retains only exact original Genesis-authored synthetic evaluation code and preregistrations. It is a source inspection reference, NOT independently runnable, and is not part of the V0 reproduced package. The historical runner references a separate DistributedForge synthetic environment/replay engine and original frozen model/policy tables. Those dependencies, binaries, raw scores and weights, and all private cloud orchestration are excluded rather than silently replaced. See the recorded aggregate audits in ../evidence. The R14 no-go is deliberately preserved.

@@ -1,0 +1,14 @@
+{
+  "genesis-adversarial-curriculum-v0/stress.cpp": "9b0a5690e4226842d617dd075ddac5a29cc5e6bd6197b986f688537e4e328487",
+  "genesis-compact-residual-blind-v0/export.cpp": "4d18cd5e7c1e2932dd69803b3b7a6d9b7baffcd1602871ba32140662669ac42c",
+  "genesis-compact-residual-blind-v0/evaluate.py": "a9232c1fd2352c8e8bdbfaac56a97d92faa330ec0f65dec612f0792d78e7d2cc",
+  "genesis-compact-residual-blind-v0/audit.py": "c4cc585516050a3d2dce62569fbdf22e2584d2297507f1d872a9274b344c30c4",
+  "genesis-compact-residual-blind-v0/eval.cpp": "7bd8d20ddbb77cbe65edb55fd70cd5fe57f2d53d5621127a7509bf7fa6c718c6",
+  "genesis-compact-residual-blind-v0/PREREGISTRATION.md": "52d218fd07772190bfa04fa86cd9426088b6ad09c04422a4bf5865ec3eb9e7d6",
+  "genesis-compact-residual-blind-v0/AUDIT-PREREGISTRATION.md": "6df4ae8557e1290eb046b04648267dcbaac80fb2bed211c3353b4dac3bef7bf1",
+  "genesis-residual-transfer-v0/transfer-stress.cpp": "9291415693be5f02c6daa686426b83d39efaa2e5b41a39b7ac0a6aef14044003",
+  "genesis-residual-transfer-v0/eval.cpp": "56c53669f55fcd29f96d0ae93076ea549275e308843b91a3494ce53e214ffda0",
+  "genesis-residual-transfer-v0/evaluate.py": "1f7339f1a329eb1b09b197b12ff09e325d5498e52e8f0d165771a380ffefc558",
+  "genesis-residual-transfer-v0/PREREGISTRATION.md": "14e6c061cde198d11f27aea6939d94b52c78a682f4ac5454de8b33eff03874c9",
+  "genesis-residual-transfer-v0/SEALED-NOGO.md": "47e15d5371d401134798202ac2f95ab028aac56bde23c4b2f7f328a03373794a"
+}

@@ -1,0 +1,10 @@
+Fresh local check: both Lean commands completed successfully. Captured stdout:
+Lean (version 4.29.0, x86_64-unknown-linux-gnu, commit 98dc76e3c0a9b856c9b98726b713fb04fab16740, Release)
+'Genesis.check_sound' depends on axioms: [propext, Quot.sound]
+'Genesis.acceptable_no_forbidden' depends on axioms: [propext]
+'Genesis.acceptable_goal' depends on axioms: [propext, Quot.sound]
+'bitCertificate' depends on axioms: [propext]
+'clockCertificate' depends on axioms: [propext]
+'gridCertificate' depends on axioms: [propext]
+
+The packaging wrapper subsequently failed on an incorrect expected filename for the Python audit (it actually prints stdout). The Lean invocations and Python audit completed before that unrelated wrapper check.

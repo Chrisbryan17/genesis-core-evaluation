@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+train_receipts.json
+train_summary.txt

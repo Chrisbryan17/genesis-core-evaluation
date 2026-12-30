@@ -1,0 +1,12 @@
+bit fixed 24 / 24 mean queries 2.625 total ms 61.0
+bit random 24 / 24 mean queries 2.833 total ms 74.1
+bit entropy 24 / 24 mean queries 2.25 total ms 51.9
+bit goal 24 / 24 mean queries 2.167 total ms 635.8
+clock fixed 24 / 24 mean queries 3.333 total ms 55.8
+clock random 24 / 24 mean queries 2.708 total ms 52.0
+clock entropy 24 / 24 mean queries 2.167 total ms 44.9
+clock goal 24 / 24 mean queries 2.083 total ms 562.5
+grid fixed 24 / 24 mean queries 2.542 total ms 36.8
+grid random 24 / 24 mean queries 3.333 total ms 37.9
+grid entropy 24 / 24 mean queries 2.333 total ms 27.8
+grid goal 24 / 24 mean queries 2.083 total ms 234.2

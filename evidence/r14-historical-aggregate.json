@@ -1,0 +1,55 @@
+{
+  "scope": "Historical frozen R13 policy transfer to four unseen synthetic disturbance families; failure retained. All archived pair means and intervals independently recomputed from score rows; no simulator replay or weight publication.",
+  "source_archive_sha256": "7e608608aced0bda9efd49a67341cea03d58c9b7bf1a0886585f3687beae734e",
+  "original_scores_sha256": "fb545410c403b03815f8d348de4807670b6a6fa038f262073682edc64a7f1a3c",
+  "original_summary_sha256": "113ad1ac3616c32c9d5cb2ee907103d3c29aa8a4fee1554eb4714a948dfa8ea6",
+  "unique_worlds": 1024,
+  "pair_statistics_recomputed": 130,
+  "outcomes": {
+    "a": {
+      "worst_pooled_lower95": 1.4694140296570617,
+      "family": {
+        "0": {
+          "worst_control_mean": 11.4296875,
+          "gate_pass": true
+        },
+        "1": {
+          "worst_control_mean": -9.80859375,
+          "gate_pass": false
+        },
+        "2": {
+          "worst_control_mean": 6.6953125,
+          "gate_pass": true
+        },
+        "3": {
+          "worst_control_mean": -30.25,
+          "gate_pass": false
+        }
+      },
+      "original_gate_pass": false
+    },
+    "b": {
+      "worst_pooled_lower95": 2.0477142465811498,
+      "family": {
+        "0": {
+          "worst_control_mean": 13.62890625,
+          "gate_pass": true
+        },
+        "1": {
+          "worst_control_mean": -12.390625,
+          "gate_pass": false
+        },
+        "2": {
+          "worst_control_mean": 9.72265625,
+          "gate_pass": true
+        },
+        "3": {
+          "worst_control_mean": -30.6015625,
+          "gate_pass": false
+        }
+      },
+      "original_gate_pass": false
+    }
+  },
+  "verdict": "NO-GO: positive pooled lower bounds do not establish per-family robustness; families 1 and 3 failed for both variants. No transfer claim."
+}
